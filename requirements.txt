@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+chromadb
+pypdf
+python-docx
+fastapi
+uvicorn
+python-multipart
+
+#langchain
